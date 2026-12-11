@@ -1,4 +1,4 @@
-# garakscriptet!
+# Natte och Mikaels garakscript första versionen 
 
 Kör en garak scan mot en Ollama-modell och få en HTML-rapport med
 exakt prompt o exakt svar för varje träff
